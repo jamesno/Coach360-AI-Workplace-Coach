@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A workplace coaching studio for productive one-on-ones, skill rehearsal, and actionable workflows.">
+<title>Coach360 — Workplace coaching studio</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="engine.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="mark" aria-hidden="true">C<span>↗</span></span><span>coach<span class="brand-accent">360</span></span></div>
+  <div class="top-right"><span class="status-pill"><span class="dot"></span><span id="statusText">Demo ready</span></span><a class="github" href="https://github.com/jamesno/Coach360-AI-Workplace-Coach" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+</header>
+<main class="shell">
+  <aside class="sidebar">
+    <div class="eyebrow">Coaching studio</div>
+    <h1>Make your next move count.</h1>
+    <p class="intro">Prepare, practice, and turn workplace goals into dependable next steps.</p>
+    <nav aria-label="Coaching modes" id="modes" class="mode-list">
+      <button class="mode active" data-mode="meeting" aria-pressed="true"><span class="mode-icon">◎</span><span><strong>1:1 preparation</strong><small>Make conversations count</small></span><span class="chevron">›</span></button>
+      <button class="mode" data-mode="practice" aria-pressed="false"><span class="mode-icon">✦</span><span><strong>Skill practice</strong><small>Rehearse and improve</small></span><span class="chevron">›</span></button>
+      <button class="mode" data-mode="task" aria-pressed="false"><span class="mode-icon">▤</span><span><strong>Task workflow</strong><small>Move from plan to action</small></span><span class="chevron">›</span></button>
+    </nav>
+    <div class="privacy"><span class="shield" aria-hidden="true">◈</span><div><strong>Private by design</strong><p>No accounts or saved chats. Avoid entering confidential employee or company data.</p></div></div>
+    <footer>Portfolio project by James E. Norwood Jr.</footer>
+  </aside>
+  <section class="workspace">
+    <div class="workspace-head"><div><div class="eyebrow">Your session</div><h2 id="modeTitle">Prepare for a 1:1</h2><p id="modeDescription">Get clear on the outcome, organize your thoughts, and leave with a useful follow-up plan.</p></div></div>
+    <div class="steps" id="steps" aria-label="Session roadmap"></div>
+    <div class="workspace-grid">
+      <section class="card setup" aria-labelledby="setupTitle">
+        <div class="card-top"><h3 id="setupTitle">Set your direction</h3><button type="button" id="sampleBtn" class="text-button">Try a sample</button></div>
+        <form id="setupForm">
+          <label for="role">Your role</label>
+          <select id="role"><option>Technology professional</option><option>Data analyst</option><option>Business analyst</option><option>Project manager</option><option>Team leader</option><option>Executive</option><option>Individual contributor</option><option>Job seeker</option></select>
+          <div class="form-grid"><div><label for="level">Experience</label><select id="level"><option>Intermediate</option><option>Beginner</option><option>Advanced</option><option>Executive</option></select></div><div><label for="style">Coaching style</label><select id="style"><option>Supportive &amp; direct</option><option>Socratic</option><option>Step-by-step</option><option>Challenging</option></select></div></div>
+          <label for="goal">What do you want to achieve?</label>
+          <textarea id="goal" rows="3" required maxlength="600" placeholder="Discuss my career progression with my manager."></textarea>
+          <label for="context">Helpful context <span class="optional">Optional</span></label>
+          <textarea id="context" rows="4" maxlength="2000" placeholder="Recent achievements, challenges, or a deadline…"></textarea>
+          <label for="provider">Response mode</label>
+          <select id="provider"><option value="demo">Guided demo — no API needed</option><option value="live" id="liveOption" disabled>Live AI — server API key required</option></select>
+          <p class="field-hint" id="providerHint">Demo responses use structured templates, not an AI model.</p>
+          <button class="primary" type="submit" id="startBtn">Start coaching <span>→</span></button>
+        </form>
+      </section>
+      <section class="card session" aria-labelledby="sessionTitle">
+        <div class="card-top"><div class="session-heading"><div class="avatar">C↗</div><div><h3 id="sessionTitle">Coach360</h3><small id="sessionLabel">Ready when you are</small></div></div><button type="button" class="text-button" id="resetBtn">New session</button></div>
+        <div id="conversation" class="conversation" role="log" aria-live="polite" aria-label="Coaching conversation">
+          <div class="welcome"><span class="welcome-icon" aria-hidden="true">↗</span><h3>Good conversations start with clarity.</h3><p>Choose a goal and start your session. Your coach will guide you through practical next steps.</p></div>
+        </div>
+        <div id="quickActions" class="quick-actions" aria-label="Suggested replies"></div>
+        <form id="replyForm" class="reply-form"><label for="reply" class="sr-only">Your reply</label><textarea id="reply" rows="2" maxlength="2000" placeholder="Continue the conversation…" disabled></textarea><button class="send" type="submit" id="sendBtn" disabled aria-label="Send message">↑</button></form>
+        <div class="session-footer"><button class="text-button" type="button" id="copyBtn" disabled>Copy transcript</button><button class="text-button" type="button" id="downloadBtn" disabled>Download .txt</button><span id="turnCount">0 messages</span></div>
+      </section>
+    </div>
+    <div class="bottom-note"><span>Human judgment comes first.</span> Avoid confidential workplace data. Coach360 offers practice and guidance, not certified performance ratings or autonomous workplace actions.</div>
+    <p class="notice" id="notice" role="status"></p>
+  </section>
+</main>
+</body>
+</html>

@@ -41,7 +41,7 @@ def main():
             page.get_by_text("ROLE-PLAY SCENARIO",exact=False).wait_for()
             page.locator("#reply").fill("I would explain the uncertainty and suggest a next step.")
             page.get_by_role("button",name="Send message").click()
-            page.get_by_text("REFLECTION CHECKLIST",exact=False).wait_for()
+            page.locator(".message.assistant .bubble").last.filter(has_text="REFLECTION CHECKLIST").wait_for()
             page.get_by_role("button",name="Task workflow").click()
             page.get_by_role("button",name="Try a sample").click()
             page.get_by_role("button",name="Start coaching").click()

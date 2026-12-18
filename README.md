@@ -6,6 +6,12 @@ A workplace coaching studio for 1:1 preparation, professional skill rehearsal, a
 
 Coach360 translates workplace objectives into structured coaching conversations. The no-key guided demo runs entirely in the browser; optional live AI uses a local Python server and a server-side OpenAI API key.
 
+## Live demonstration
+
+**[Launch Coach360 — Public guided demo](https://coach360-james-norwood.gratefulbuttercup4.chatgpt.site)**
+
+Try the three coaching modes directly in your browser. No software installation, account, or API key is required. The public site is a browser-only guided demo hosted on ChatGPT Sites, using the tested frontend from this repository. Optional live AI remains available only through your own configured local Python server.
+
 ## Features
 
 | Coaching mode | What it helps with |
@@ -89,7 +95,9 @@ docs/               Architecture, sample scenarios, deployment guidance
 
 The optional local backend listens on loopback by default. **Do not expose it as a public API with a paid key without authentication, authorization, rate limiting, abuse protection, HTTPS, and monitoring.**
 
-For a public, no-key portfolio demo, publish the contents of the `web/` directory to a static HTTPS host. For GitHub Pages, use a Pages workflow that uploads the `web/` directory as an artifact (or manually configure a compatible publishing branch). This repository does not assume Pages is enabled. The static site works in guided demo mode; a static host cannot provide the optional Python API.
+The [live public demo](https://coach360-james-norwood.gratefulbuttercup4.chatgpt.site) is deployed as a static HTTPS site on ChatGPT Sites from the contents of the `web/` directory. The deployed version uses the frontend from this repository's commit `859c470`. Future source changes require a new deployment to update the public demo.
+
+To host an alternative public, no-key portfolio demo, publish the contents of the `web/` directory to a static HTTPS host. For GitHub Pages, use a Pages workflow that uploads the `web/` directory as an artifact (or manually configure a compatible publishing branch). This repository does not assume Pages is enabled. The static site works in guided demo mode; a static host cannot provide the optional Python API.
 
 See [architecture and deployment](docs/architecture.md) and [sample scenarios](docs/scenarios.md).
 

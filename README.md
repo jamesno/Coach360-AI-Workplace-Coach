@@ -112,3 +112,7 @@ See [architecture and deployment](docs/architecture.md) and [sample scenarios](d
 ## Responsible use
 
 Coach360 is a learning and productivity tool, not a substitute for qualified HR, legal, or management judgment. Review all outputs; do not rely on generated recommendations for high-stakes employment decisions. No account system or persistent database is implemented. Transcript downloads are initiated by the user.
+
+## Stride career coach
+
+[Explore Stride](stride/README.md) for career planning, measurable goals, skill evidence and weekly progress reviews. Run it independently from the workplace coaching demo.

@@ -1,5 +1,7 @@
 # Coach360 — AI Workplace Coach
 
+[![License Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-076b57.svg)](LICENSE)
+
 A workplace coaching studio for 1:1 preparation, professional skill rehearsal, and narrow task workflows.
 
 **Portfolio project by James E. Norwood Jr.** | Data Analytics (STEM) · Project Management · Enterprise IT
@@ -112,3 +114,9 @@ See [architecture and deployment](docs/architecture.md) and [sample scenarios](d
 ## Responsible use
 
 Coach360 is a learning and productivity tool, not a substitute for qualified HR, legal, or management judgment. Review all outputs; do not rely on generated recommendations for high-stakes employment decisions. No account system or persistent database is implemented. Transcript downloads are initiated by the user.
+
+## License and participation
+
+The [Apache-2.0 license](LICENSE) applies to original software contributions released by the maintainer to the extent the maintainer holds the relevant rights. Third-party materials retain their own terms. See [copyright](COPYRIGHT.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+[Contributing](CONTRIBUTING.md) · [Reporting a security issue](SECURITY.md)
